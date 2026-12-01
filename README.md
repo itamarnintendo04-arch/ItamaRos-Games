@@ -1,10 +1,15 @@
 # ItamaRos Games – Studio Website
 
-Static bilingual (Hebrew / English) site for ItamaRos Games. No build step.
+Static multilingual site for ItamaRos Games. No build step.
+Languages: English (default), Español, Français, Deutsch, Português.
 
-- `index.html` – page structure
-- `styles.css` – space/gaming theme, responsive
-- `script.js` – translations, news list (`NEWS`), contact email (`CONTACT_EMAIL`), starfield
+Everything you normally edit is at the top of `script.js`:
 
-Add a news item: put a new object at the top of `NEWS` in `script.js`.
-Language can be forced with `?lang=en` / `?lang=he`.
+- `GAMES` – each game has `name`, `url`, `released` (YYYY-MM-DD, or `null` for "coming soon"),
+  `desc` per language, optional `image`. The hero **Play** button always points to the
+  released game with the newest date. Clicking a game card opens that game's site.
+- `NEWS` – newest first.
+- `CONTACT_EMAIL` – where the contact form sends to (empty = "coming soon" note).
+- `LANGS` / `I18N` – add a language by adding a block with every key.
+
+Language is picked from `?lang=xx`, then the visitor's saved choice, then their browser language, then English.
