@@ -55,7 +55,7 @@ img, svg { display: block; }
 .lang-select:hover, .lang-select:focus { border-color: var(--cyan); outline: none; }
 .lang-select option { background: var(--bg-2); color: var(--text); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.latest-note { color: var(--muted); font-size: 14px; margin: 14px 0 0; min-height: 1.2em; }
+
 .menu-btn { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
 .menu-btn span { display: block; width: 22px; height: 2px; background: var(--text); margin: 5px 0; border-radius: 2px; transition: transform .25s, opacity .25s; }
 .menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }

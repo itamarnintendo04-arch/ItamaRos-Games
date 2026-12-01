@@ -6,8 +6,9 @@
 // Leave empty to show a "coming soon" note instead.
 const CONTACT_EMAIL = "";
 
-// Games. The hero "Play" button always points at the released game with
-// the newest `released` date. Clicking any game card opens its `url`.
+// Games. The hero "Play" button scrolls to this list. Released games are
+// shown newest first (the newest gets a "Latest" badge); clicking a card
+// opens that game's `url`.
 // To add a game: add an object here (any order). Use `released: null`
 // for a game that's announced but not out yet (shown as "Coming soon").
 const GAMES = [
@@ -57,7 +58,7 @@ const I18N = {
     "nav.about": "About", "nav.games": "Games", "nav.news": "News", "nav.contact": "Contact",
     "hero.eyebrow": "Independent game studio",
     "hero.lead": "We build games born from curiosity, a love of space and the urge to play. The adventure starts here.",
-    "hero.play": "Play {game} 🚀", "hero.latest": "Our latest release", "hero.more": "Meet the studio",
+    "hero.play": "Play our games 🚀", "hero.more": "Meet the studio",
     "about.title": "About us",
     "about.text": "ItamaRos Games is an independent game studio. We believe a great game starts with a simple idea, grows through lots of trial and error, and ends up as an experience you want to come back to. SpaceShip is our first game – and there's much more on the way.",
     "about.v1t": "Fun first", "about.v1": "Every decision passes one simple test: is it fun to play?",
@@ -81,7 +82,7 @@ const I18N = {
     "nav.about": "Nosotros", "nav.games": "Juegos", "nav.news": "Noticias", "nav.contact": "Contacto",
     "hero.eyebrow": "Estudio de juegos independiente",
     "hero.lead": "Creamos juegos nacidos de la curiosidad, el amor por el espacio y las ganas de jugar. La aventura empieza aquí.",
-    "hero.play": "Jugar {game} 🚀", "hero.latest": "Nuestro último lanzamiento", "hero.more": "Conoce el estudio",
+    "hero.play": "Jugar a nuestros juegos 🚀", "hero.more": "Conoce el estudio",
     "about.title": "Quiénes somos",
     "about.text": "ItamaRos Games es un estudio de videojuegos independiente. Creemos que un gran juego empieza con una idea sencilla, crece a base de mucho ensayo y error, y termina siendo una experiencia a la que quieres volver. SpaceShip es nuestro primer juego, y vienen muchos más.",
     "about.v1t": "Diversión ante todo", "about.v1": "Cada decisión pasa una prueba sencilla: ¿es divertido jugarlo?",
@@ -105,7 +106,7 @@ const I18N = {
     "nav.about": "À propos", "nav.games": "Jeux", "nav.news": "Actus", "nav.contact": "Contact",
     "hero.eyebrow": "Studio de jeux indépendant",
     "hero.lead": "Nous créons des jeux nés de la curiosité, de l'amour de l'espace et de l'envie de jouer. L'aventure commence ici.",
-    "hero.play": "Jouer à {game} 🚀", "hero.latest": "Notre dernière sortie", "hero.more": "Découvrir le studio",
+    "hero.play": "Jouer à nos jeux 🚀", "hero.more": "Découvrir le studio",
     "about.title": "Qui sommes-nous",
     "about.text": "ItamaRos Games est un studio de jeux vidéo indépendant. Nous pensons qu'un bon jeu commence par une idée simple, grandit à force d'essais et d'erreurs, et devient une expérience à laquelle on a envie de revenir. SpaceShip est notre premier jeu – et beaucoup d'autres arrivent.",
     "about.v1t": "Le fun avant tout", "about.v1": "Chaque décision passe un test simple : est-ce amusant à jouer ?",
@@ -129,7 +130,7 @@ const I18N = {
     "nav.about": "Über uns", "nav.games": "Spiele", "nav.news": "News", "nav.contact": "Kontakt",
     "hero.eyebrow": "Unabhängiges Spielestudio",
     "hero.lead": "Wir entwickeln Spiele aus Neugier, Liebe zum Weltall und Lust am Spielen. Das Abenteuer beginnt hier.",
-    "hero.play": "{game} spielen 🚀", "hero.latest": "Unser neuestes Spiel", "hero.more": "Das Studio kennenlernen",
+    "hero.play": "Unsere Spiele spielen 🚀", "hero.more": "Das Studio kennenlernen",
     "about.title": "Über uns",
     "about.text": "ItamaRos Games ist ein unabhängiges Spielestudio. Wir glauben, dass ein gutes Spiel mit einer einfachen Idee beginnt, durch viel Ausprobieren wächst und am Ende ein Erlebnis wird, zu dem man gerne zurückkehrt. SpaceShip ist unser erstes Spiel – und es kommt noch viel mehr.",
     "about.v1t": "Spaß zuerst", "about.v1": "Jede Entscheidung besteht einen einfachen Test: Macht es Spaß?",
@@ -153,7 +154,7 @@ const I18N = {
     "nav.about": "Sobre", "nav.games": "Jogos", "nav.news": "Notícias", "nav.contact": "Contato",
     "hero.eyebrow": "Estúdio de jogos independente",
     "hero.lead": "Criamos jogos nascidos da curiosidade, do amor pelo espaço e da vontade de jogar. A aventura começa aqui.",
-    "hero.play": "Jogar {game} 🚀", "hero.latest": "Nosso lançamento mais recente", "hero.more": "Conheça o estúdio",
+    "hero.play": "Jogar nossos jogos 🚀", "hero.more": "Conheça o estúdio",
     "about.title": "Quem somos",
     "about.text": "A ItamaRos Games é um estúdio de jogos independente. Acreditamos que um ótimo jogo começa com uma ideia simples, cresce com muita tentativa e erro e vira uma experiência à qual você quer voltar. SpaceShip é o nosso primeiro jogo – e há muito mais a caminho.",
     "about.v1t": "Diversão em primeiro lugar", "about.v1": "Cada decisão passa por um teste simples: é divertido de jogar?",
@@ -234,19 +235,6 @@ function renderGames() {
   }
 }
 
-function renderHero() {
-  const btn = document.getElementById("play-latest");
-  const note = document.getElementById("latest-note");
-  if (latest) {
-    btn.href = latest.url;
-    btn.textContent = t("hero.play").replace("{game}", latest.name);
-    note.textContent = `${t("hero.latest")}: ${latest.name}`;
-    btn.hidden = false;
-  } else {
-    btn.hidden = true; note.textContent = "";
-  }
-}
-
 function renderNews() {
   const list = document.getElementById("news-list");
   const fmt = new Intl.DateTimeFormat(lang, { day: "numeric", month: "long", year: "numeric" });
@@ -268,7 +256,7 @@ function setLang(next) {
   document.querySelector('meta[name="description"]').content = t("meta.description");
   document.getElementById("lang").value = lang;
   document.getElementById("form-status").textContent = "";
-  renderHero(); renderGames(); renderNews();
+  renderGames(); renderNews();
   store("lang", lang);
 }
 
