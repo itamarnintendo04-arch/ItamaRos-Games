@@ -12,3 +12,9 @@ Everything you normally edit is at the top of `script.js`:
 - `LANGS` / `I18N` – add a language by adding a block with every key.
 
 Language is picked from `?lang=xx`, then the visitor's saved choice, then their browser language, then English.
+
+## Google verification tag (protected)
+
+`index.html` contains the Google Search Console verification `<meta>` tag. Don't remove or edit it.
+`scripts/check-verification.js` checks it, and a GitHub Action runs that check on every push and pull request.
+Run it locally with `node scripts/check-verification.js`.
