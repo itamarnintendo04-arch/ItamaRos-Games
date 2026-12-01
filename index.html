@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ItamaRos Games</title>
+  <meta name="description" content="ItamaRos Games – סטודיו עצמאי למשחקים, היוצרים של SpaceShip.">
+  <meta name="theme-color" content="#070818">
+  <meta property="og:title" content="ItamaRos Games">
+  <meta property="og:description" content="Indie game studio – the makers of SpaceShip.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand" aria-label="ItamaRos Games">
+        <img src="favicon.svg" alt="" width="34" height="34">
+        <span>ItamaRos<b>Games</b></span>
+      </a>
+      <nav id="nav" class="nav">
+        <a href="#about" data-i18n="nav.about">מי אנחנו</a>
+        <a href="#games" data-i18n="nav.games">המשחקים</a>
+        <a href="#news" data-i18n="nav.news">חדשות</a>
+        <a href="#contact" data-i18n="nav.contact">צור קשר</a>
+      </nav>
+      <div class="header-actions">
+        <button id="lang" class="lang-btn" type="button" aria-label="Switch language">EN</button>
+        <button id="menu" class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow" data-i18n="hero.eyebrow">סטודיו עצמאי למשחקים</p>
+        <h1 class="hero-title">ItamaRos <span>Games</span></h1>
+        <p class="hero-lead" data-i18n="hero.lead">אנחנו בונים משחקים שנולדים מתוך סקרנות, אהבה לחלל ורצון לשחק. ההרפתקה מתחילה כאן.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://spaceship-site.vercel.app" target="_blank" rel="noopener" data-i18n="hero.play">לשחק ב-SpaceShip 🚀</a>
+          <a class="btn btn-ghost" href="#about" data-i18n="hero.more">הכירו אותנו</a>
+        </div>
+      </div>
+      <div class="planet" aria-hidden="true"></div>
+      <div class="hero-ship" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><use href="#ship"/></svg>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="about.title">מי אנחנו</h2>
+        <div class="about-grid">
+          <p class="about-text" data-i18n="about.text">ItamaRos Games הוא סטודיו עצמאי לפיתוח משחקים. אנחנו מאמינים שמשחק טוב מתחיל ברעיון פשוט, ממשיך בהמון ניסוי וטעייה ומסתיים בחוויה שרוצים לחזור אליה. SpaceShip הוא המשחק הראשון שלנו – ויש עוד הרבה בדרך.</p>
+          <ul class="values">
+            <li><span class="v-icon">🎮</span><div><h3 data-i18n="about.v1t">כיף קודם כל</h3><p data-i18n="about.v1">כל החלטה עוברת את המבחן הפשוט: האם זה כיף לשחק?</p></div></li>
+            <li><span class="v-icon">🛠️</span><div><h3 data-i18n="about.v2t">בנוי באהבה</h3><p data-i18n="about.v2">מעצבים, מתכנתים ומשפרים כל פרט בעצמנו.</p></div></li>
+            <li><span class="v-icon">🌌</span><div><h3 data-i18n="about.v3t">חולמים בגדול</h3><p data-i18n="about.v3">מתחילים בקטן, אבל השמיים הם לא הגבול.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="games" class="section">
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="games.title">המשחקים שלנו</h2>
+        <div class="games-grid">
+          <article class="game-card">
+            <div class="game-art" aria-hidden="true">
+              <div class="game-art-stars"></div>
+              <svg class="game-art-ship" viewBox="0 0 64 64"><use href="#ship"/></svg>
+            </div>
+            <div class="game-body">
+              <div class="game-head">
+                <h3>SpaceShip</h3>
+                <span class="badge" data-i18n="games.available">זמין עכשיו</span>
+              </div>
+              <p data-i18n="games.spaceship">המשחק הראשון של הסטודיו: קחו את ההגה של חללית, התחמקו מסכנות ותנו לכוכבים להוביל אתכם. נכנסים ומשחקים ישר מהדפדפן.</p>
+              <a class="btn btn-primary" href="https://spaceship-site.vercel.app" target="_blank" rel="noopener" data-i18n="games.cta">לאתר המשחק ↗</a>
+            </div>
+          </article>
+          <article class="game-card game-card--soon">
+            <div class="game-art game-art--soon" aria-hidden="true"><span>?</span></div>
+            <div class="game-body">
+              <div class="game-head">
+                <h3 data-i18n="games.nextTitle">המשחק הבא</h3>
+                <span class="badge badge--muted" data-i18n="games.soon">בקרוב</span>
+              </div>
+              <p data-i18n="games.next">משהו חדש מתבשל במעבדה. עקבו אחרי החדשות כדי להיות הראשונים לשמוע.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="section">
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="news.title">חדשות</h2>
+        <div id="news-list" class="news-grid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap contact-wrap">
+        <div>
+          <h2 class="section-title" data-i18n="contact.title">צור קשר</h2>
+          <p class="contact-lead" data-i18n="contact.lead">יש לכם רעיון, שאלה, באג שמצאתם או סתם רוצים להגיד שלום? נשמח לשמוע מכם.</p>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <label><span data-i18n="contact.name">שם</span>
+            <input name="name" type="text" required autocomplete="name"></label>
+          <label><span data-i18n="contact.email">אימייל</span>
+            <input name="email" type="email" required autocomplete="email" dir="ltr"></label>
+          <label><span data-i18n="contact.message">הודעה</span>
+            <textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn-primary" type="submit" data-i18n="contact.send">שליחה</button>
+          <p id="form-status" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> ItamaRos Games</span>
+      <span data-i18n="footer.tag">נבנה בין הכוכבים ✦</span>
+    </div>
+  </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ship" viewBox="0 0 64 64">
+      <path d="M32 4c7 8 11 18 11 30l7 9v9l-9-5h-4l-2 6h-6l-2-6h-4l-9 5v-9l7-9c0-12 4-22 11-30z" fill="#e8ecff"/>
+      <circle cx="32" cy="24" r="5" fill="#38e1ff"/>
+      <path d="M27 53h10l-5 9z" fill="#ff7a3d"/>
+    </symbol>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+</html>
