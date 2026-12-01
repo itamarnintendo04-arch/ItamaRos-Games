@@ -147,20 +147,6 @@ a.game-card:hover, a.game-card:focus-visible { transform: translateY(-4px); bord
 .news-card h3 { margin: 8px 0; font-size: 18px; }
 .news-card p { margin: 0; color: var(--muted); }
 
-/* Contact */
-.contact-wrap { display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px; }
-.contact-lead { color: var(--muted); font-size: 18px; margin: 0; }
-.contact-form { display: grid; gap: 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
-.contact-form label { display: grid; gap: 6px; font-weight: 500; font-size: 15px; }
-.contact-form input, .contact-form textarea {
-  font: inherit; color: var(--text); background: rgba(7,8,24,.6); border: 1px solid var(--line);
-  border-radius: 12px; padding: 12px 14px; resize: vertical; transition: border-color .2s, box-shadow .2s;
-}
-.contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(56,225,255,.18); }
-.contact-form .btn { justify-self: start; }
-.form-status { margin: 0; min-height: 1.4em; font-size: 15px; color: var(--cyan); }
-.form-status.error { color: var(--orange); }
-
 /* Footer */
 .site-footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 14px; }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
@@ -179,7 +165,7 @@ a.game-card:hover, a.game-card:focus-visible { transform: translateY(-4px); bord
   }
   .nav.open { max-height: 320px; }
   .nav a { padding: 16px; border-top: 1px solid var(--line); font-size: 17px; }
-  .about-grid, .games-grid, .contact-wrap { grid-template-columns: 1fr; gap: 28px; }
+  .about-grid, .games-grid { grid-template-columns: 1fr; gap: 28px; }
   .news-grid { grid-template-columns: 1fr; }
   .section { padding: 64px 0; }
   .planet { width: 110vw; inset-inline-end: -55vw; opacity: .45; }

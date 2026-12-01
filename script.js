@@ -2,10 +2,6 @@
 //  CONFIG – everything you normally edit lives in this block
 // =====================================================================
 
-// Email that receives contact-form messages (opens the visitor's mail app).
-// Leave empty to show a "coming soon" note instead.
-const CONTACT_EMAIL = "";
-
 // Games. The hero "Play" button scrolls to this list. Released games are
 // shown newest first (the newest gets a "Latest" badge); clicking a card
 // opens that game's `url`.
@@ -55,7 +51,7 @@ const LANGS = { en: "English", es: "Español", fr: "Français", de: "Deutsch", p
 const I18N = {
   en: {
     "lang.label": "Language",
-    "nav.about": "About", "nav.games": "Games", "nav.news": "News", "nav.contact": "Contact",
+    "nav.about": "About", "nav.games": "Games", "nav.news": "News",
     "hero.eyebrow": "Independent game studio",
     "hero.lead": "We build games born from curiosity, a love of space and the urge to play. The adventure starts here.",
     "hero.play": "Play our games 🚀", "hero.more": "Meet the studio",
@@ -68,18 +64,12 @@ const I18N = {
     "games.cta": "Visit the game site ↗",
     "games.nextTitle": "Next game", "games.next": "Something new is brewing in the lab. Follow the news to be the first to know.",
     "news.title": "News",
-    "contact.title": "Contact",
-    "contact.lead": "Got an idea, a question, a bug you found, or just want to say hi? We'd love to hear from you.",
-    "contact.name": "Name", "contact.email": "Email", "contact.message": "Message", "contact.send": "Send",
-    "contact.invalid": "Please fill in all fields with a valid email address.",
-    "contact.opening": "Opening your email app… thank you! 🚀",
-    "contact.unset": "The contact form is coming soon. Thanks for your patience!",
     "footer.tag": "Built among the stars ✦",
     "meta.description": "ItamaRos Games – an independent game studio, the makers of SpaceShip.",
   },
   es: {
     "lang.label": "Idioma",
-    "nav.about": "Nosotros", "nav.games": "Juegos", "nav.news": "Noticias", "nav.contact": "Contacto",
+    "nav.about": "Nosotros", "nav.games": "Juegos", "nav.news": "Noticias",
     "hero.eyebrow": "Estudio de juegos independiente",
     "hero.lead": "Creamos juegos nacidos de la curiosidad, el amor por el espacio y las ganas de jugar. La aventura empieza aquí.",
     "hero.play": "Jugar a nuestros juegos 🚀", "hero.more": "Conoce el estudio",
@@ -92,18 +82,12 @@ const I18N = {
     "games.cta": "Ir al sitio del juego ↗",
     "games.nextTitle": "Próximo juego", "games.next": "Algo nuevo se está cocinando en el laboratorio. Sigue las noticias para enterarte primero.",
     "news.title": "Noticias",
-    "contact.title": "Contacto",
-    "contact.lead": "¿Tienes una idea, una pregunta, encontraste un bug o solo quieres saludar? Nos encantaría saber de ti.",
-    "contact.name": "Nombre", "contact.email": "Correo electrónico", "contact.message": "Mensaje", "contact.send": "Enviar",
-    "contact.invalid": "Completa todos los campos con un correo válido.",
-    "contact.opening": "Abriendo tu aplicación de correo… ¡gracias! 🚀",
-    "contact.unset": "El formulario de contacto estará disponible pronto. ¡Gracias por tu paciencia!",
     "footer.tag": "Hecho entre las estrellas ✦",
     "meta.description": "ItamaRos Games – estudio de videojuegos independiente, creadores de SpaceShip.",
   },
   fr: {
     "lang.label": "Langue",
-    "nav.about": "À propos", "nav.games": "Jeux", "nav.news": "Actus", "nav.contact": "Contact",
+    "nav.about": "À propos", "nav.games": "Jeux", "nav.news": "Actus",
     "hero.eyebrow": "Studio de jeux indépendant",
     "hero.lead": "Nous créons des jeux nés de la curiosité, de l'amour de l'espace et de l'envie de jouer. L'aventure commence ici.",
     "hero.play": "Jouer à nos jeux 🚀", "hero.more": "Découvrir le studio",
@@ -116,18 +100,12 @@ const I18N = {
     "games.cta": "Voir le site du jeu ↗",
     "games.nextTitle": "Prochain jeu", "games.next": "Quelque chose de nouveau se prépare au labo. Suivez les actus pour être les premiers informés.",
     "news.title": "Actualités",
-    "contact.title": "Contact",
-    "contact.lead": "Une idée, une question, un bug repéré, ou juste envie de dire bonjour ? Écrivez-nous.",
-    "contact.name": "Nom", "contact.email": "E-mail", "contact.message": "Message", "contact.send": "Envoyer",
-    "contact.invalid": "Veuillez remplir tous les champs avec une adresse e-mail valide.",
-    "contact.opening": "Ouverture de votre messagerie… merci ! 🚀",
-    "contact.unset": "Le formulaire de contact arrive bientôt. Merci de votre patience !",
     "footer.tag": "Conçu parmi les étoiles ✦",
     "meta.description": "ItamaRos Games – studio de jeux vidéo indépendant, créateur de SpaceShip.",
   },
   de: {
     "lang.label": "Sprache",
-    "nav.about": "Über uns", "nav.games": "Spiele", "nav.news": "News", "nav.contact": "Kontakt",
+    "nav.about": "Über uns", "nav.games": "Spiele", "nav.news": "News",
     "hero.eyebrow": "Unabhängiges Spielestudio",
     "hero.lead": "Wir entwickeln Spiele aus Neugier, Liebe zum Weltall und Lust am Spielen. Das Abenteuer beginnt hier.",
     "hero.play": "Unsere Spiele spielen 🚀", "hero.more": "Das Studio kennenlernen",
@@ -140,18 +118,12 @@ const I18N = {
     "games.cta": "Zur Spielseite ↗",
     "games.nextTitle": "Nächstes Spiel", "games.next": "Im Labor entsteht gerade etwas Neues. Folge den News, um es als Erste:r zu erfahren.",
     "news.title": "News",
-    "contact.title": "Kontakt",
-    "contact.lead": "Eine Idee, eine Frage, einen Bug gefunden oder einfach Hallo sagen? Wir freuen uns auf deine Nachricht.",
-    "contact.name": "Name", "contact.email": "E-Mail", "contact.message": "Nachricht", "contact.send": "Senden",
-    "contact.invalid": "Bitte fülle alle Felder mit einer gültigen E-Mail-Adresse aus.",
-    "contact.opening": "Dein E-Mail-Programm wird geöffnet… danke! 🚀",
-    "contact.unset": "Das Kontaktformular kommt bald. Danke für deine Geduld!",
     "footer.tag": "Zwischen den Sternen gebaut ✦",
     "meta.description": "ItamaRos Games – ein unabhängiges Spielestudio, die Macher von SpaceShip.",
   },
   pt: {
     "lang.label": "Idioma",
-    "nav.about": "Sobre", "nav.games": "Jogos", "nav.news": "Notícias", "nav.contact": "Contato",
+    "nav.about": "Sobre", "nav.games": "Jogos", "nav.news": "Notícias",
     "hero.eyebrow": "Estúdio de jogos independente",
     "hero.lead": "Criamos jogos nascidos da curiosidade, do amor pelo espaço e da vontade de jogar. A aventura começa aqui.",
     "hero.play": "Jogar nossos jogos 🚀", "hero.more": "Conheça o estúdio",
@@ -164,12 +136,6 @@ const I18N = {
     "games.cta": "Ir para o site do jogo ↗",
     "games.nextTitle": "Próximo jogo", "games.next": "Algo novo está sendo preparado no laboratório. Acompanhe as notícias para saber primeiro.",
     "news.title": "Notícias",
-    "contact.title": "Contato",
-    "contact.lead": "Tem uma ideia, uma pergunta, achou um bug ou só quer dizer oi? Adoraríamos ouvir você.",
-    "contact.name": "Nome", "contact.email": "E-mail", "contact.message": "Mensagem", "contact.send": "Enviar",
-    "contact.invalid": "Preencha todos os campos com um e-mail válido.",
-    "contact.opening": "Abrindo seu aplicativo de e-mail… obrigado! 🚀",
-    "contact.unset": "O formulário de contato estará disponível em breve. Obrigado pela paciência!",
     "footer.tag": "Feito entre as estrelas ✦",
     "meta.description": "ItamaRos Games – estúdio de jogos independente, criadores de SpaceShip.",
   },
@@ -255,7 +221,6 @@ function setLang(next) {
   document.querySelectorAll("[data-i18n]").forEach((e) => { e.textContent = t(e.dataset.i18n); });
   document.querySelector('meta[name="description"]').content = t("meta.description");
   document.getElementById("lang").value = lang;
-  document.getElementById("form-status").textContent = "";
   renderGames(); renderNews();
   store("lang", lang);
 }
@@ -283,31 +248,13 @@ nav.addEventListener("click", (e) => {
   if (e.target.tagName === "A") { nav.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false"); }
 });
 
-// Contact form
-document.getElementById("contact-form").addEventListener("submit", (e) => {
-  e.preventDefault();
-  const form = e.target;
-  const status = document.getElementById("form-status");
-  const data = Object.fromEntries(new FormData(form));
-  status.classList.remove("error");
-  if (!form.checkValidity() || !data.name.trim() || !data.message.trim()) {
-    status.textContent = t("contact.invalid"); status.classList.add("error"); return;
-  }
-  if (!CONTACT_EMAIL) { status.textContent = t("contact.unset"); return; }
-  const subject = encodeURIComponent(`ItamaRos Games – ${data.name}`);
-  const body = encodeURIComponent(`${data.message}\n\n— ${data.name} <${data.email}>`);
-  location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
-  status.textContent = t("contact.opening");
-  form.reset();
-});
-
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Reveal on scroll
 const io = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
   entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("visible"); io.unobserve(en.target); } });
 }, { threshold: 0.12 }) : null;
-document.querySelectorAll(".section-title, .about-grid, .contact-wrap").forEach((e) => {
+document.querySelectorAll(".section-title, .about-grid").forEach((e) => {
   if (io) { e.classList.add("reveal"); io.observe(e); }
 });
 
