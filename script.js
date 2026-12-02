@@ -11,7 +11,7 @@ const GAMES = [
   {
     name: "SpaceShip",
     url: "https://spaceship-site.vercel.app",
-    released: "2026-11-15", // YYYY-MM-DD – set to the real release date
+    released: "2026-11-21", // YYYY-MM-DD – set to the real release date
     art: "ship",
     desc: {
       en: "Take the helm of a spaceship, dodge danger and let the stars guide you. Jump in and play right in your browser.",
@@ -34,7 +34,7 @@ const NEWS = [
     pt: ["Nosso site está no ar!", "Bem-vindo à nova casa da ItamaRos Games. Aqui você encontra todos os nossos jogos, atualizações e notícias."],
   },
   {
-    date: "2026-11-15",
+    date: "2026-11-21",
     en: ["SpaceShip is ready to play", "Our first game is waiting for you – head to the game's site and start flying."],
     es: ["SpaceShip ya se puede jugar", "Nuestro primer juego te espera: entra en su sitio y empieza a volar."],
     fr: ["SpaceShip est jouable", "Notre premier jeu vous attend : rendez-vous sur son site et décollez."],
