@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iOS Signer – ItamaRos Games</title>
+  <meta name="description" data-i18n-content="signer.meta" content="Sign the latest build of ItamaRos Games titles with your own certificate and install it on your iPhone.">
+  <meta name="theme-color" content="#070818">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-signer">
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="./" class="brand" aria-label="ItamaRos Games">
+        <img src="favicon.svg" alt="" width="34" height="34">
+        <span>ItamaRos<b>Games</b></span>
+      </a>
+      <nav id="nav" class="nav">
+        <a href="./#about" data-i18n="nav.about">About</a>
+        <a href="./#games" data-i18n="nav.games">Games</a>
+        <a href="./#news" data-i18n="nav.news">News</a>
+        <a href="signer.html" class="active" aria-current="page" data-i18n="nav.signer">iOS Signer</a>
+      </nav>
+      <div class="header-actions">
+        <label class="lang-wrap">
+          <span class="sr-only" data-i18n="lang.label">Language</span>
+          <select id="lang" class="lang-select"></select>
+        </label>
+        <button id="menu" class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="section signer-main">
+    <div class="wrap signer-wrap">
+      <p class="eyebrow" data-i18n="signer.eyebrow">iOS only</p>
+      <h1 class="section-title" data-i18n="signer.title">iOS Signer</h1>
+      <p class="signer-lead" data-i18n="signer.lead">Pick a game, add your certificate and profile, and get the latest build signed and ready to install on your iPhone.</p>
+
+      <p id="ios-note" class="notice" hidden data-i18n="signer.notIos">This signer is for iPhone and iPad. Open this page on your iOS device to install the signed app.</p>
+      <p id="offline-note" class="notice notice--warn" hidden data-i18n="signer.offline">The signing server isn't connected yet. Please check back soon.</p>
+
+      <form id="sign-form" class="signer-form" novalidate>
+        <label>
+          <span><b class="step">1</b> <span data-i18n="signer.game">Game</span></span>
+          <select id="game" name="game" required disabled>
+            <option value="" data-i18n="signer.loading">Loading games…</option>
+          </select>
+          <small id="game-info" class="hint"></small>
+        </label>
+
+        <div class="file-row">
+          <label class="file-field">
+            <span><b class="step">2</b> <span data-i18n="signer.p12">Certificate (.p12)</span></span>
+            <input id="p12" name="p12" type="file" accept=".p12,.pfx,application/x-pkcs12" required>
+          </label>
+          <label class="file-field">
+            <span><b class="step">3</b> <span data-i18n="signer.prov">Provisioning profile (.mobileprovision)</span></span>
+            <input id="prov" name="mobileprovision" type="file" accept=".mobileprovision" required>
+          </label>
+        </div>
+
+        <label>
+          <span><b class="step">4</b> <span data-i18n="signer.password">Certificate password</span></span>
+          <span class="pw-row">
+            <input id="password" name="password" type="password" autocomplete="off" autocapitalize="off" spellcheck="false">
+            <button id="pw-toggle" class="pw-toggle" type="button" data-i18n="signer.show">Show</button>
+          </span>
+        </label>
+
+        <button id="sign-btn" class="btn btn-primary" type="submit" data-i18n="signer.submit">Sign &amp; install 🚀</button>
+        <p id="sign-status" class="form-status" role="status" aria-live="polite"></p>
+        <p class="privacy" data-i18n="signer.privacy">🔒 Your certificate and password are sent over HTTPS only to sign this build, and are deleted right after. Nothing is stored.</p>
+      </form>
+
+      <section id="result" class="result-card" hidden aria-live="polite">
+        <h2 data-i18n="signer.ready">Ready to install!</h2>
+        <p id="result-app" class="result-app"></p>
+        <div class="result-actions">
+          <a id="install-btn" class="btn btn-primary" href="#" data-i18n="signer.install">Install on iPhone</a>
+          <a id="download-btn" class="btn btn-ghost" href="#" data-i18n="signer.download">Download signed IPA</a>
+        </div>
+        <p id="result-expiry" class="hint"></p>
+        <p class="hint" data-i18n="signer.trustHint">After installing, if iOS asks, trust the developer in Settings → General → VPN &amp; Device Management.</p>
+        <button id="again-btn" class="link-btn" type="button" data-i18n="signer.again">Sign another</button>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> ItamaRos Games</span>
+      <span data-i18n="footer.tag">Built among the stars ✦</span>
+    </div>
+  </footer>
+
+  <script src="signer.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

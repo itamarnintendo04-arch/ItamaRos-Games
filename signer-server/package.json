@@ -1,0 +1,16 @@
+{
+  "name": "itamaros-signer-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Re-signs the latest IPA of ItamaRos Games titles with the visitor's certificate and serves an iOS install link.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "busboy": "1.6.0"
+  }
+}

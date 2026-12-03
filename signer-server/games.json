@@ -1,0 +1,8 @@
+[
+  {
+    "id": "spaceship",
+    "name": "SpaceShip",
+    "repo": "OWNER/SPACESHIP-REPO",
+    "asset": "\\.ipa$"
+  }
+]
