@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /signer
+
+Sitemap: https://itamaros-games.vercel.app/sitemap.xml
