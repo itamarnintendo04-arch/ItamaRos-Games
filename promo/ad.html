@@ -185,15 +185,16 @@ function render(t) {
     ship(W / 2, cy - 250 * U + Math.sin(lt * 2) * 12 * U, 120, 0, 1 + 0.3 * Math.sin(t * 25));
     text("Play SpaceShip now", W / 2, cy - 40 * U, portrait ? 74 : 110, { grad: true, glow: "rgba(56,225,255,.45)" });
     // URL pill
-    const url = "spaceship-site.vercel.app";
-    ctx.font = `600 ${50 * U}px Rubik`;
+    const url = "spaceship.games.itamaros.online";
+    const urlSize = portrait ? 42 : 50;
+    ctx.font = `700 ${urlSize * U}px Rubik`;
     const pw = ctx.measureText(url).width + 90 * U, ph = 96 * U, py = cy + 90 * U;
     const pa = out((lt - .5) / .6);
     ctx.globalAlpha = s4 * pa;
     ctx.fillStyle = grad(W / 2 - pw / 2, 0, W / 2 + pw / 2, 0);
     ctx.shadowColor = "rgba(91,120,255,.6)"; ctx.shadowBlur = 40 * U;
     ctx.beginPath(); ctx.roundRect(W / 2 - pw / 2, py, pw, ph, ph / 2); ctx.fill(); ctx.shadowBlur = 0;
-    text(url, W / 2, py + ph / 2, 50, { font: "Rubik", weight: 700, color: "#060716" });
+    text(url, W / 2, py + ph / 2, urlSize, { font: "Rubik", weight: 700, color: "#060716" });
     ctx.globalAlpha = s4;
     text("More games coming soon ✦", W / 2, py + ph + 90 * U, 44, { font: "Rubik", weight: 500, color: "#9aa3d6", alpha: out((lt - 1.2) / .6) });
     // brand footer

@@ -2,15 +2,21 @@
 //  CONFIG – everything you normally edit lives in this block
 // =====================================================================
 
+// Every game lives at https://<slug>.games.itamaros.online – the address is
+// built from `slug`, so don't put URLs here.
+const GAME_DOMAIN = "games.itamaros.online";
+const gameUrl = (slug) => `https://${slug}.${GAME_DOMAIN}`;
+
 // Games. The hero "Play" button scrolls to this list. Released games are
 // shown newest first (the newest gets a "Latest" badge); clicking a card
-// opens that game's `url`.
-// To add a game: add an object here (any order). Use `released: null`
-// for a game that's announced but not out yet (shown as "Coming soon").
+// opens that game's site.
+// To add a game: add an object here (any order) with a lowercase `slug`
+// (letters, digits, hyphens). Use `released: null` for a game that's
+// announced but not out yet (shown as "Coming soon").
 const GAMES = [
   {
     name: "SpaceShip",
-    url: "https://spaceship-site.vercel.app",
+    slug: "spaceship",
     released: "2026-11-21", // YYYY-MM-DD – set to the real release date
     art: "ship",
     desc: {
@@ -152,7 +158,11 @@ function store(k, v) { try { localStorage.setItem(k, v); } catch (_) {} }
 function load(k) { try { return localStorage.getItem(k); } catch (_) { return null; } }
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
-const released = GAMES.filter((g) => g.released && g.url)
+for (const g of GAMES) {
+  if (!/^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/.test(g.slug || "")) console.error(`Game "${g.name}" needs a valid slug`);
+  g.url = gameUrl(g.slug);
+}
+const released = GAMES.filter((g) => g.released && g.slug)
   .sort((a, b) => b.released.localeCompare(a.released));
 const latest = released[0] || null;
 const upcoming = GAMES.filter((g) => !g.released);

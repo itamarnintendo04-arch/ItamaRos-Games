@@ -21,7 +21,7 @@ Take the helm. Dodge danger. Let the stars guide you. 🚀
 
 ItamaRos Games is an independent game studio building games born from curiosity and a love of space. SpaceShip is our first game – and it's ready to play right now.
 
-🎮 Play SpaceShip: https://spaceship-site.vercel.app
+🎮 Play SpaceShip: https://spaceship.games.itamaros.online
 🌌 ItamaRos Games: https://games.itamaros.online
 
 ✦ More games are on the way – subscribe so you don't miss the next launch.
@@ -34,7 +34,7 @@ We believe a great game starts with a simple idea, grows through lots of trial a
 
 ### Pinned comment
 ```
-🚀 SpaceShip is out now – play it here: https://spaceship-site.vercel.app
+🚀 SpaceShip is out now – play it here: https://spaceship.games.itamaros.online
 
 Played it already? Tell us what you think below 👇 – and what kind of game you'd like to see next from ItamaRos Games!
 ```
@@ -56,7 +56,7 @@ Can you dodge them all? 🚀 SpaceShip by ItamaRos Games #shorts
 ### Description
 ```
 Take the helm. Dodge danger. Let the stars guide you.
-🎮 Play SpaceShip: https://spaceship-site.vercel.app
+🎮 Play SpaceShip: https://spaceship.games.itamaros.online
 🌌 More games: https://games.itamaros.online
 
 #shorts #SpaceShip #IndieGame #ItamaRosGames #SpaceGame
@@ -64,5 +64,5 @@ Take the helm. Dodge danger. Let the stars guide you.
 
 ### Pinned comment
 ```
-🚀 Play SpaceShip now: https://spaceship-site.vercel.app – tell us what you think 👇
+🚀 Play SpaceShip now: https://spaceship.games.itamaros.online – tell us what you think 👇
 ```
