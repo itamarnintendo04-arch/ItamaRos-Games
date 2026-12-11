@@ -5,7 +5,10 @@
 // Every game lives at https://<slug>.games.itamaros.online – the address is
 // built from `slug`, so don't put URLs here.
 const GAME_DOMAIN = "games.itamaros.online";
-const gameUrl = (slug) => `https://${slug}.${GAME_DOMAIN}`;
+// TEMPORARY: games whose <slug>.games.itamaros.online address isn't live yet.
+// Remove the entry once the subdomain is connected in Vercel + DNS.
+const PENDING_DOMAIN = { spaceship: "https://spaceship-site.vercel.app" };
+const gameUrl = (slug) => PENDING_DOMAIN[slug] || `https://${slug}.${GAME_DOMAIN}`;
 
 // Games. The hero "Play" button scrolls to this list. Released games are
 // shown newest first (the newest gets a "Latest" badge); clicking a card
