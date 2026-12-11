@@ -18,9 +18,3 @@ Language is picked from `?lang=xx`, then the visitor's saved choice, then their 
 `index.html` contains the Google Search Console verification `<meta>` tag. Don't remove or edit it.
 `scripts/check-verification.js` checks it, and a GitHub Action runs that check on every push and pull request.
 Run it locally with `node scripts/check-verification.js`.
-
-## iOS Signer (`signer.html`)
-
-Visitors pick a game, add their `.p12`, `.mobileprovision` and password, and get the latest build signed with an install link.
-The page talks to the signing server in `signer-server/` (see its README for deploy steps).
-Set the server URL in `SIGNER_API_URL` at the top of `signer.js`. Until then the page shows "not connected yet".

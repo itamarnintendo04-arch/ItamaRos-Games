@@ -51,7 +51,7 @@ const LANGS = { en: "English", es: "Español", fr: "Français", de: "Deutsch", p
 const I18N = {
   en: {
     "lang.label": "Language",
-    "nav.about": "About", "nav.games": "Games", "nav.news": "News", "nav.signer": "iOS Signer",
+    "nav.about": "About", "nav.games": "Games", "nav.news": "News",
     "hero.eyebrow": "Independent game studio",
     "hero.lead": "We build games born from curiosity, a love of space and the urge to play. The adventure starts here.",
     "hero.play": "Play our games 🚀", "hero.more": "Meet the studio",
@@ -69,7 +69,7 @@ const I18N = {
   },
   es: {
     "lang.label": "Idioma",
-    "nav.about": "Nosotros", "nav.games": "Juegos", "nav.news": "Noticias", "nav.signer": "Firmador iOS",
+    "nav.about": "Nosotros", "nav.games": "Juegos", "nav.news": "Noticias",
     "hero.eyebrow": "Estudio de juegos independiente",
     "hero.lead": "Creamos juegos nacidos de la curiosidad, el amor por el espacio y las ganas de jugar. La aventura empieza aquí.",
     "hero.play": "Jugar a nuestros juegos 🚀", "hero.more": "Conoce el estudio",
@@ -87,7 +87,7 @@ const I18N = {
   },
   fr: {
     "lang.label": "Langue",
-    "nav.about": "À propos", "nav.games": "Jeux", "nav.news": "Actus", "nav.signer": "Signature iOS",
+    "nav.about": "À propos", "nav.games": "Jeux", "nav.news": "Actus",
     "hero.eyebrow": "Studio de jeux indépendant",
     "hero.lead": "Nous créons des jeux nés de la curiosité, de l'amour de l'espace et de l'envie de jouer. L'aventure commence ici.",
     "hero.play": "Jouer à nos jeux 🚀", "hero.more": "Découvrir le studio",
@@ -105,7 +105,7 @@ const I18N = {
   },
   de: {
     "lang.label": "Sprache",
-    "nav.about": "Über uns", "nav.games": "Spiele", "nav.news": "News", "nav.signer": "iOS-Signierer",
+    "nav.about": "Über uns", "nav.games": "Spiele", "nav.news": "News",
     "hero.eyebrow": "Unabhängiges Spielestudio",
     "hero.lead": "Wir entwickeln Spiele aus Neugier, Liebe zum Weltall und Lust am Spielen. Das Abenteuer beginnt hier.",
     "hero.play": "Unsere Spiele spielen 🚀", "hero.more": "Das Studio kennenlernen",
@@ -123,7 +123,7 @@ const I18N = {
   },
   pt: {
     "lang.label": "Idioma",
-    "nav.about": "Sobre", "nav.games": "Jogos", "nav.news": "Notícias", "nav.signer": "Assinador iOS",
+    "nav.about": "Sobre", "nav.games": "Jogos", "nav.news": "Notícias",
     "hero.eyebrow": "Estúdio de jogos independente",
     "hero.lead": "Criamos jogos nascidos da curiosidade, do amor pelo espaço e da vontade de jogar. A aventura começa aqui.",
     "hero.play": "Jogar nossos jogos 🚀", "hero.more": "Conheça o estúdio",
@@ -140,9 +140,6 @@ const I18N = {
     "meta.description": "ItamaRos Games – estúdio de jogos independente, criadores de SpaceShip.",
   },
 };
-
-// Page-specific strings (e.g. signer.js loaded before this file) are merged in.
-if (window.I18N_EXTRA) for (const [code, strings] of Object.entries(window.I18N_EXTRA)) Object.assign(I18N[code] || (I18N[code] = {}), strings);
 
 // =====================================================================
 //  APP
@@ -225,10 +222,8 @@ function setLang(next) {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i18n]").forEach((e) => { e.textContent = t(e.dataset.i18n); });
   document.querySelectorAll("[data-i18n-content]").forEach((e) => { e.content = t(e.dataset.i18nContent); });
-  document.querySelectorAll("[data-i18n-placeholder]").forEach((e) => { e.placeholder = t(e.dataset.i18nPlaceholder); });
   document.getElementById("lang").value = lang;
   renderGames(); renderNews();
-  document.dispatchEvent(new CustomEvent("langchange", { detail: lang }));
   store("lang", lang);
 }
 
